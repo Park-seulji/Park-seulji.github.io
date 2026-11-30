@@ -1,0 +1,413 @@
+
+/* 전체 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 홈페이지 기본 디자인 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F7FA;
+    color: #172B4D;
+}
+
+/* 상단 메뉴 */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    background-color: white;
+}
+
+/* 이름 */
+header h1 {
+    font-size: 24px;
+}
+
+/* 메뉴 */
+nav a {
+    text-decoration: none;
+    color: #52647A;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #3976B9;
+}
+
+/* 메인 영역 */
+main {
+    padding: 70px 10%;
+}
+
+/* 메인 화면 */
+#home {
+    padding: 100px 0 120px;
+}
+
+/* 메인 작은 제목 */
+#home .home-label {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #3976B9;
+    margin-bottom: 25px;
+}
+
+/* 메인 큰 제목 */
+#home h2 {
+    font-size: 46px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #172B4D;
+}
+
+/* 메인 소개 문구 */
+#home .home-description {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #64748B;
+    margin-bottom: 30px;
+}
+
+/* 프로젝트 바로가기 */
+#home .home-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #3976B9;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+#home .home-button:hover {
+    background-color: #285D96;
+}
+
+
+/* ABOUT ME 영역 */
+#about {
+    padding: 40px 0;
+}
+
+#about h2,
+#skills h2,
+#projects h2,
+#contact h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* 프로필과 소개글 좌우 배치 */
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.7fr;
+    gap: 20px;
+}
+
+/* PROFILE, INTRODUCTION 공통 디자인 */
+.profile,
+.introduction {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+
+/* 소제목 */
+.profile h3,
+.introduction h3 {
+    font-size: 15px;
+    color: #3976B9;
+    margin-bottom: 20px;
+}
+
+/* 프로필 이름 */
+.profile h4 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+#about .profile .profile-name {
+    font-size: 13px;
+    color: #94A3B8;
+}
+
+/* 프로필 정보 */
+.profile-info {
+    margin-top: 25px;
+}
+
+#about .profile-info p {
+    font-size: 14px;
+    color: #52647A;
+    line-height: 2;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.profile-info strong {
+    display: inline-block;
+    width: 65px;
+    color: #172B4D;
+}
+
+/* GitHub 링크 */
+.profile-info a {
+    color: #3976B9;
+    text-decoration: none;
+}
+
+.profile-info a:hover {
+    text-decoration: underline;
+}
+
+/* 자기소개 */
+#about .introduction p {
+    font-size: 15px;
+    color: #52647A;
+    line-height: 2;
+}
+
+/* SKILLS 영역 */
+#skills {
+    padding: 40px 0;
+}
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.skill-category {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    min-width: 0;
+}
+
+.skill-category h3 {
+    font-size: 15px;
+    color: #3976B9;
+    margin-bottom: 12px;
+}
+
+#skills .skill-category p {
+    font-size: 13px;
+    color: #52647A;
+    line-height: 1.9;
+}
+
+
+
+/* PROJECTS 영역 */
+#projects {
+    padding: 50px 0;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+
+/* 프로젝트 유형 */
+.project-type {
+    color: #3976B9;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* 프로젝트 이름 */
+.project-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* 프로젝트 설명 */
+#projects .project-description {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* 프로젝트 정보 */
+.project-info {
+    background-color: #F5F7FA;
+    padding: 20px;
+    border-radius: 6px;
+    line-height: 2;
+}
+
+#projects .project-info p {
+    font-size: 14px;
+    color: #52647A;
+}
+
+.project-info strong {
+    display: inline-block;
+    min-width: 85px;
+    color: #172B4D;
+}
+
+/* 담당 업무 */
+.project-role {
+    margin-top: 25px;
+}
+
+.project-role h4 {
+    margin-bottom: 10px;
+    color: #3976B9;
+    font-size: 17px;
+}
+
+.project-role ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.project-role li {
+    font-size: 14px;
+    color: #52647A;
+}
+
+
+/* 프로젝트 기능별 영역 */
+.project-section {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid #E2E8F0;
+}
+
+/* 기능별 제목 */
+.project-section h4 {
+    font-size: 18px;
+    color: #3976B9;
+    margin-bottom: 10px;
+}
+
+/* 기능별 설명 */
+#projects .project-section-description {
+    font-size: 14px;
+    color: #64748B;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* 프로젝트 이미지 그리드 */
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* 이미지 카드 */
+.gallery-item {
+    background-color: #F5F7FA;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    min-width: 0;
+}
+
+/* 이미지 */
+.gallery-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 5px;
+    display: block;
+}
+
+/* 이미지 설명 */
+#projects .gallery-item p {
+    margin-top: 10px;
+    color: #52647A;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+
+/* CONTACT 영역 */
+#contact {
+    margin-top: 50px;
+    padding-bottom: 30px;
+}
+
+#contact > p {
+    color: #64748B;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+
+/* 작은 화면 대응 */
+@media (max-width: 768px) {
+
+    main {
+        padding: 50px 6%;
+    }
+
+    header {
+        padding: 20px 6%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 12px;
+    }
+
+    /* 메인 화면 */
+    #home {
+        padding: 70px 0 90px;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+
+    #home .home-description {
+        font-size: 14px;
+    }
+
+    /* ABOUT 세로 배치 */
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* SKILLS 세로 배치 */
+    .skill-list {
+        grid-template-columns: 1fr;
+    }
+
+    /* PROJECTS 여백 조정 */
+    .project-card {
+        padding: 20px;
+    }
+
+    /* 프로젝트 이미지 한 줄씩 배치 */
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: auto;
+        max-height: 360px;
+    }
+}
