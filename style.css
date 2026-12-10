@@ -411,3 +411,12 @@ main {
         max-height: 360px;
     }
 }
+
+/* PROFILE 증명사진 */
+.profile-photo {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+}
