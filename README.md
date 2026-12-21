@@ -29,16 +29,6 @@
 
 [GitHub Repository](https://github.com/Park-seulji/infp_Team-project)
 
-### 2. Vlog Face Mosaic
-- YOLO 기반 얼굴 검출 및 모자이크 서비스
-- 얼굴 특징값을 활용한 사용자 구분
-- 특정 인물을 제외하고 나머지 얼굴 모자이크 처리
-- 동영상 업로드 및 결과 영상 저장 기능 구현
-
-**Tech:** Python, YOLO, OpenCV, ONNX Runtime, InsightFace
-
-[GitHub Repository](https://github.com/Park-seulji/2nd-project)
-
 ---
 
 ## 🌐 Portfolio
